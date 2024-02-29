@@ -2,6 +2,23 @@ Welcome to the DriveEase wiki!
 
 # Rent a Car
 
-O proposito desta wiki é para servir como base para o trabalho de Projeto De Desenvolvimento De Software
+O propósito desta wiki é para servir como base para o trabalho de Projeto De Desenvolvimento De Software
 
 ![tranquilidade](https://github.com/Rafaa04/DriveEase/assets/120560459/80428d97-70a8-481e-88bd-136ddfe9df76)
+
+O projeto contará com x sprints :
+
+. Sprint 1 — [Visão do produto]()
+
+. Sprint 2 — [Definição do negócio]()
+
+. Sprint 3 — [Definição dos requisitos]()
+
+. Sprint 4 — [Planeamento inicial do projeto]()
+
+. Sprint 5 — [Dev sprint]()
+
+. Sprint 6 — [Dev sprint]()
+
+. Sprint 7 — [Dev sprint]()
+
