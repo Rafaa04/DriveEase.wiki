@@ -10,7 +10,7 @@ O projeto contará com x sprints :
 
 . Sprint 1 — [Visão do produto](https://github.com/Rafaa04/DriveEase/wiki/SPO1-%E2%80%90-Vis%C3%A3o-do-Produto)
 
-. Sprint 2 — [Definição do negócio]()
+. Sprint 2 — [Definição do negócio](https://github.com/Rafaa04/DriveEase/wiki/SPO2-%E2%80%90-Defini%C3%A7%C3%A3o-do-neg%C3%B3cio)
 
 . Sprint 3 — [Definição dos requisitos]()
 
