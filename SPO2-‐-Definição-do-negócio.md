@@ -4,7 +4,10 @@
 ### Relação entre entidades
 
 
-### Diagrama de classes
+### Modelo de Domínio
+
+## **Diagrama**
+ <((((((((((((((imagem aqui))))))))))))>
 ## **Definições**
 
 * **Cliente:** Entidade que aluga um carro da empresa de aluguer de carros para uso pessoal ou empresarial. 
