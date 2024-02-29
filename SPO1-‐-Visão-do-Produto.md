@@ -1,6 +1,3 @@
-### Visão do produto
-
-
 ### Introdução ao problema
 
 
