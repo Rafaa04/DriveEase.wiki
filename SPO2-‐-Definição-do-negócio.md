@@ -1,6 +1,13 @@
 ### Casos de uso
 
 
+
+### BPMN
+
+
+### Diagrama de Classes
+ <((((((((((((((imagem aqui))))))))))))>
+
 ### Definições de classes
 
 * **Cliente:** Entidade que aluga um carro da empresa de aluguer de carros para uso pessoal ou empresarial. 
@@ -23,12 +30,6 @@
 * **Estado do carro:** Define o estado de manutenção de um carro, como em manutenção programada, em reparo, em inspeção, pronto para uso, etc., juntamente com detalhes adicionais sobre as atividades de manutenção realizadas.
 
 
-
-### BPMN
-
-
-### Diagrama de Classes
- <((((((((((((((imagem aqui))))))))))))>
 
 
 ### Diagrama de casos de uso
