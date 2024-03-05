@@ -4,7 +4,7 @@
 ### Relação entre entidades
 
 
-### Definições
+### Definições de Classes
 
 * **Cliente:** Entidade que aluga um carro da empresa de aluguer de carros para uso pessoal ou empresarial. 
 
