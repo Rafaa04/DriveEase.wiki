@@ -5,16 +5,34 @@ Posto isto em prática pretendemos, divulgar e associar a nossa empresa nos mais
 
 ### Requisitos Funcionais
 
+**RF01** - Um utilizador deve poder fazer login no sistema usando o seu nome de utilizador e a sua palavra passe, após ter efetuado registo com o respetivo nome de utilizador e palvra passe.
+
+**RF02** - O sistema deve verificar a disponibilidade do veículo na data e local inseridos pelo cliente.
+
+**RF03** - O sistema deve fazer um resumo de todas as informações relativas á reserva antes de ser efetuado o pagamento.
+
+**RF04** - O sistema deve verificar se o pagamneto efetuado pelo cliente foi dado como confirmado.
+
+**RF05** - O sistema deve enviar um email de confirmação da reserva do veículo e um email a confirmar o levantamento/entrega do automóvel. 
 
 ### Requisitos não funcionais
 
+**RNF01** - A componente referente á comunicação, por intermédio de mensagens, deve ser suportada pela aplicação de forma independente;
+
+**RNF02** - O utilizador ao se registar deve usar um e-mail e um nº de telemóvel válidos;
+
+**RNF03** - A app, deve ser compatível com o Android 9.0 ou superior e com o iOS 11 ou superior, assim como deve ter compatibilidade com a versão atual ou superior do browser escolhido caso seja utilizado na web.
 
 ### Stakeholders
 
-Clientes - Os clientes usam o nosso website ou app para através de um registo/login procurar a viatura nos dias e local pretendidos que mais se adequa às suas necessidades.
+**Clientes** - Os clientes usam o nosso website ou app para através de um registo/login procurar a viatura nos dias e local pretendidos que mais se adequa às suas necessidades.
 
-Oficinas - As oficinas que têm um contrato com as nossas lojas em diferentes locais, são usadas para conseguir manter a nossa frota automóvel mecanicamente fiável o mais depressa possível.
+**Oficinas** - As oficinas que têm um contrato com as nossas lojas em diferentes locais, são usadas para conseguir manter a nossa frota automóvel mecanicamente fiável o mais depressa possível.
 
 ### Processos de negócio
 
-Gestão de aluguer (levantamento/entrega) das viaturas - 
+**Gestão de aluguer (levantamento/entrega) das viaturas** - O cliente acessa o site ou a aplicação móvel da empresa de aluguer. O cliente navega pelos veículos disponíveis, introduz as datas de aluguer e os locais de levantamento e entrega, e seleciona quaisquer extras desejados. O sistema processa a solicitação e verifica a disponibilidade do veículo, após confirmar os detalhes da reserva, e confirmar o pagamento, uma vez que a reserva e o pagamento é confirmada, o sistema envia automaticamente uma confirmação para o cliente por email. No dia agendado, o cliente dirige-se ao local de levantamento designado e depois de confirmar os dados com a rececionista, um representante da empresa verifica rapidamente os documentos, faz uma inspeção ao automóvel e entrega as chaves do veículo ao cliente. Durante o período de aluguer, o cliente tem acesso a informações úteis através do site ou da aplicação móvel, como localização do veículo, instruções de utilização, e suporte ao cliente. No final do período de aluguer, o cliente devolve o veículo no local e data acordados/reservados, depois um representante da empresa realiza uma nova inspeção do veículo, registando qualquer dano adicional e cobrando uma taxa por danos causados se estes tiverem acontecido. Após a conclusão da inspeção, o cliente finaliza o processo de devolução, com os rececionistas da agência de destino, confirmando a entrega das chaves.
+
+**Gestão de manutenção das viaturas** - Cabe a um representante da empresa de cada agência, agendar as manutenções periodicas de cada veículo de modo que não interfiram com os alugueres. Caso ocorram manutenções não programadas, cabe a este representante, tomar a decisão de acordo com a situação, caso ocorra algum problema com a viatura enquanto esta está em periodo de aluguer, o cliente deve informar a empresa e dirigir ate á agência caso seja possível, depois o representante da empresa deve avaliar o que aconteceu e caso tenha sido algo não intencional deverá atribuir outra viatura ao cliente e levar o carro até á oficina respetiva. Caso não seja possível dirigir se com o carro até á agência, o representante da empresa deve acionar seguro/reboque e garantir o retorno do cliente e ocupantes até á agência, onde lhe atribuirá uma nova viatura até ao fim do periodo de aluguer. Caso tenha acontecido algum acidente, deve ser acionado o seguro do automóvel e será cobrada uma taxa pelos danos ao cliente.
+
+**Gestão de avaliação e feedback daos clientes** - Após a devolução do veículo, o cliente é convidado por email a realizar um inquerito de avaliação sobre a experiência de aluguer através do site ou da aplicação móvel. Este feedback irá ser utilizado pela empresa para melhorar os seus serviços e atender melhor às necessidades dos clientes.
