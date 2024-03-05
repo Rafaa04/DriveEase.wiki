@@ -26,6 +26,9 @@
 
 * **Tecnico:** Profissional qualificado que presta serviços técnicos ou de reparo em nome da empresa.
 * **Estado do carro:** Define o estado de manutenção de um carro, como em manutenção programada, em reparo, em inspeção, pronto para uso, etc., juntamente com detalhes adicionais sobre as atividades de manutenção realizadas.
+### Diagrama de casos de uso
+
+
 ### BPMN
 
 
