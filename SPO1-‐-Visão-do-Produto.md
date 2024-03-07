@@ -17,7 +17,7 @@ Posto isto em prática pretendemos, divulgar e associar a nossa empresa nos mais
 
 ### Requisitos não funcionais
 
-**RNF01** - A componente referente á comunicação, por intermédio de mensagens, deve ser suportada pela aplicação de forma independente;
+**RNF01** - A componente referente á comunicação, por intermédio de emails, deve ser suportada pela aplicação de forma independente;
 
 **RNF02** - O utilizador ao se registar deve usar um e-mail e um nº de telemóvel válidos;
 
