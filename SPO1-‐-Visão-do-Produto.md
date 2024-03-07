@@ -5,13 +5,13 @@ Posto isto em prática pretendemos, divulgar e associar a nossa empresa nos mais
 
 ### Requisitos Funcionais
 
-**RF01** - Um utilizador deve poder fazer login no sistema usando o seu nome de utilizador e a sua palavra passe, após ter efetuado registo com o respetivo nome de utilizador e palvra passe.
+**RF01** - Um utilizador deve poder fazer login no sistema usando o seu nome de utilizador e a sua palavra passe, após ter efetuado registo com o respetivo nome de utilizador e palavra passe.
 
 **RF02** - O sistema deve verificar a disponibilidade do veículo na data e local inseridos pelo cliente.
 
 **RF03** - O sistema deve fazer um resumo de todas as informações relativas á reserva antes de ser efetuado o pagamento.
 
-**RF04** - O sistema deve verificar se o pagamneto efetuado pelo cliente foi dado como confirmado.
+**RF04** - O sistema deve verificar se o pagamento efetuado pelo cliente foi dado como confirmado.
 
 **RF05** - O sistema deve enviar um email de confirmação da reserva do veículo e um email a confirmar o levantamento/entrega do automóvel. 
 
