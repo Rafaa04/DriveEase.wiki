@@ -36,7 +36,8 @@
 ### Gestão de manutenção das viaturas
 ![Casos de uso - gestão de manutenção](https://github.com/Rafaa04/DriveEase/assets/120560459/221d8bba-5b05-4923-b732-0e314d3b8ac7)
 ### Gestão de avaliação e feedback dos clientes
-![Casos de uso - gestão de feedbacks](https://github.com/Rafaa04/DriveEase/assets/120560459/3e403683-ea8d-48ff-9134-4f9558f52a2d)
+![image](https://github.com/Rafaa04/DriveEase/assets/120560459/b1b37ff0-53c2-4d76-800f-2c639d46985c)
+
 
 
 ## Diagrama Entity-Relationship
