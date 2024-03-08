@@ -1,9 +1,9 @@
-### Introdução ao problema
+## Introdução ao problema
 
 Com a nossa app e website "DriveEase" pretendemos oferecer aos nossos clientes uma ampla gama de veículos ao melhor preço do mercado e sempre com a melhor qualidade, tanto a nível "físico", ou seja, oferecer sempre o nosso produto limpo, apresentável e mecanicamente confiável, tanto a nível profissional, ou seja o atendimento ao cliente. Pretendemos também facilitar a forma como é feito a aluguer dos automóveis, por oferecer, várias formas de pagamento, diferentes locais de levantamento/entrega das viaturas, bem como exigir a caução mais baixa do mercado.
 Posto isto em prática pretendemos, divulgar e associar a nossa empresa nos mais reconhecidos sites de reserva de automóveis e hotéis e assim ficar nacionalmente e mundialmente reconhecidos de forma a obter o máximo de clientes satisfeitos possível.
 
-### Requisitos Funcionais
+## Requisitos Funcionais
 
 **RF01** - Um utilizador deve poder fazer login no sistema usando o seu nome de utilizador e a sua palavra passe, após ter efetuado registo com o respetivo nome de utilizador e palavra passe.
 
@@ -23,13 +23,13 @@ Posto isto em prática pretendemos, divulgar e associar a nossa empresa nos mais
 
 **RNF03** - A app, deve ser compatível com o Android 9.0 ou superior e com o iOS 11 ou superior, assim como deve ter compatibilidade com a versão atual ou superior do browser escolhido caso seja utilizado na web.
 
-### Stakeholders
+## Stakeholders
 
 **Clientes** - Os clientes usam o nosso website ou app para através de um registo/login procurar a viatura nos dias e local pretendidos que mais se adequa às suas necessidades.
 
 **Oficinas** - As oficinas que têm um contrato com as nossas lojas em diferentes locais, são usadas para conseguir manter a nossa frota automóvel mecanicamente fiável o mais depressa possível.
 
-### Processos de negócio
+## Processos de negócio
 
 **Gestão de aluguer (levantamento/entrega) das viaturas** - O cliente entra no site ou na app da empresa de aluguer, após o registo e login. Introduz as datas de aluguer e os locais de levantamento e entrega, navega pelos veículos disponíveis e seleciona quaisquer extras desejados. O sistema processa a solicitação e verifica a disponibilidade do veículo, após confirmar os detalhes da reserva, e confirmar o pagamento, uma vez que a reserva e o pagamento são confirmados, o sistema envia automaticamente uma confirmação para o cliente por email. O cliente pode de acordo com a politica da empresa editar detalhes da sua reserva (hora e data de levantamento do veículo, até 24 horas antes) e cancelar a reserva (até 24 horas gratuitamente, com taxa se cancelar até menos de 24 horas). No dia agendado, o cliente dirige-se ao local de levantamento designado e depois de confirmar os dados com a rececionista, é efetuado o pagamento da caução, depois um representante da empresa verifica rapidamente os documentos, verifica o estado do automóvel e entrega as chaves do veículo ao cliente. Durante o período de aluguer, o cliente tem acesso a informações úteis através do site ou da aplicação móvel, como localização do veículo, instruções de utilização, e suporte ao cliente. No final do período de aluguer, o cliente devolve o veículo no local e data acordados/reservados, depois um representante da empresa realiza uma nova inspeção do veículo, registando qualquer dano adicional e cobrando a caução deixado no inicio caso tiverem sido registados danos. Após a conclusão da inspeção, o cliente finaliza o processo de devolução, com os rececionistas da agência de destino, confirmando a entrega das chaves.
 
