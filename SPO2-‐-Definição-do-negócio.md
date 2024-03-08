@@ -1,10 +1,11 @@
-### BPMN
+
+## BPMN
 
 
-### Diagrama de Classes
+## Diagrama de Classes
 
 
-### Definições de classes
+## Definições de classes
 
 * **Cliente:** Entidade que aluga um carro da empresa de aluguer de carros para uso pessoal ou empresarial. 
 
@@ -28,13 +29,20 @@
 
 
 
-### Diagrama de casos de uso
+## Diagrama de casos de uso
+
+### Gestão de aluguer (levantamento/entrega) das viaturas
+![Casos de uso - gestão de aluguer](https://github.com/Rafaa04/DriveEase/assets/120560459/9b653582-013b-4ba9-8580-1b1530c72c1f)
+### Gestão de manutenção das viaturas
+![Casos de uso - gestão de manutenção](https://github.com/Rafaa04/DriveEase/assets/120560459/221d8bba-5b05-4923-b732-0e314d3b8ac7)
+### Gestão de avaliação e feedback dos clientes
+![Casos de uso - gestão de feedbacks](https://github.com/Rafaa04/DriveEase/assets/120560459/3e403683-ea8d-48ff-9134-4f9558f52a2d)
 
 
-### Diagrama Entity-Relationship
+## Diagrama Entity-Relationship
 
 
-### Diagrama de sequência
+## Diagrama de sequência
 
 
-### Diagrama de atividade (opcional)
+## Diagrama de atividade (opcional)
