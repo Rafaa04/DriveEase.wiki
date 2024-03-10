@@ -46,13 +46,13 @@
 ## Diagrama de sequência
 ### Gestão de aluguer (levantamento/entrega) das viaturas 
 ![gestão de aluguer](https://github.com/Rafaa04/DriveEase/assets/121575075/4aee2841-1930-42d0-bf79-71db74ca30f3)
-### Gestão de avaliação e feedback dos clientes
+###Gestão de avaliação e feedback dos clientes
 ![gestão de feedbacks](https://github.com/Rafaa04/DriveEase/assets/121575075/8704f13c-b39b-4648-b10c-dc556c637915)
 ###Gestão de manutenção (programada)
 ![gestão de manutenção (programada](https://github.com/Rafaa04/DriveEase/assets/121575075/a6d9ebda-77b5-4a8e-b3c1-8c2abfb043a0)
-### Gestão de manutenção (não programada)
+###Gestão de manutenção (não programada)
 ![gestão de manutenção (não programada)](https://github.com/Rafaa04/DriveEase/assets/121575075/15545d57-7382-41ed-a55c-f7f218ec4afd)
-### Gestão de manutenção (acidente)
+###Gestão de manutenção (acidente)
 ![gestão de manutenção (acidente)](https://github.com/Rafaa04/DriveEase/assets/121575075/2eb576ba-7bdd-4b75-8869-a79c859c2f06)
 
 
